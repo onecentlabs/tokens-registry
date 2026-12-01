@@ -14601,5 +14601,21 @@
     "symbol": "WUYU",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180291/small/wuyu_logo_outline_200x200.png?1794830161"
+  },
+  {
+    "chainId": 137,
+    "address": "0xbb9b67a2b5e5858b476db55358e4824dbe61f6da",
+    "name": "EDIENPOL",
+    "symbol": "EPOL",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180481/small/EPOL_logo_200.png?1795966269"
+  },
+  {
+    "chainId": 137,
+    "address": "0xe979926c0bf5af833a98a0c2e9818e8b637f6d0a",
+    "name": "SPARK Token",
+    "symbol": "SPUSD",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180474/small/spusd-token-200.png?1795889521"
   }
 ]
