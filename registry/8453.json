@@ -34662,5 +34662,77 @@
     "symbol": "HMND",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/29645/small/humanode.jpg?1696528581"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000b1b9200405fb52a8cf",
+    "name": "Sunrun Inc. (Coinbase Tokenized Stock)",
+    "symbol": "RUNC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180543/small/RUNc-official.png?1796350825"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000cb6b2f4e33f0471556",
+    "name": "Planet Labs PBC (Coinbase Tokenized Stock)",
+    "symbol": "PLC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180544/small/PLc-official.png?1796350899"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000cf62d7125cc77d2f96",
+    "name": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)",
+    "symbol": "AURC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180545/small/AURc-official.png?1796350968"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000ee6fd7de967ea1a0dc",
+    "name": "National Beverage Corp. (Coinbase Tokenized Stock)",
+    "symbol": "FIZZC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180546/small/FIZZc-official.png?1796351040"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xf1a8a3604898a4b0204a208df2955ed3428aabc5",
+    "name": "Vanta Network",
+    "symbol": "VANTA",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/66345/small/VantaPFP.png?1782772662"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x91cea5ee73eed4fa2bede28c1f86128d725e523c",
+    "name": "Hastra PRIME",
+    "symbol": "PRIME",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/71002/small/Frame_427319702.png?1765093510"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xcb7787e319691e0993103929cf7199bf9dfa4ec8",
+    "name": "Hastra AUTO",
+    "symbol": "AUTO",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102174221/small/AUTO_200x200_%281%29.png?1782569824"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x3a5a9f459fe22e7f966b0088e655baa50610c849",
+    "name": "Hastra SMB",
+    "symbol": "SMB",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102176678/small/smbtoken.png?1788499336"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x85adb3fdc2b052cd178089df87b79fbfdafe3cf4",
+    "name": "Hastra Wrapped YLDS",
+    "symbol": "WYLDS",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/71001/small/wYLDS_Token.png?1765093251"
   }
 ]

@@ -89701,5 +89701,45 @@
     "symbol": "ONYC",
     "decimals": 9,
     "logoURI": "https://assets.coingecko.com/coins/images/67072/small/3D_ONYC.png?1779524172"
+  },
+  {
+    "chainId": 1,
+    "address": "0xba2c598e11ed093079cc324fca5bbba99f616e83",
+    "name": "Bron",
+    "symbol": "BRON",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/70826/small/bron.jpg?1795779914"
+  },
+  {
+    "chainId": 1,
+    "address": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+    "name": "LiquidManzana",
+    "symbol": "LQDM",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180524/small/lqdm-logo.png?1796230348"
+  },
+  {
+    "chainId": 1,
+    "address": "0xfe4107d99f24d2318ff04e3df44637503e146def",
+    "name": "Ten Best Coins",
+    "symbol": "TBC",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/27312/small/10_vector_coin.png?1749577274"
+  },
+  {
+    "chainId": 1,
+    "address": "0xdf046503b1a8e018ee6a8faeaf0e30085922b69e",
+    "name": "STARDUST",
+    "symbol": "STARDUST",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180529/small/stardust-logo.png?1796347948"
+  },
+  {
+    "chainId": 1,
+    "address": "0x4cf53e07e940e35a5c9ecb781af40cea0682b081",
+    "name": "VerityAI",
+    "symbol": "VERITY",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180532/small/VERITY_Token_200.png?1796284599"
   }
 ]
