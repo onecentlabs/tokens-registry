@@ -89741,5 +89741,21 @@
     "symbol": "VERITY",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180532/small/VERITY_Token_200.png?1796284599"
+  },
+  {
+    "chainId": 1,
+    "address": "0xcc14f3774769bc9c87e82fe8513c4a671ccc9468",
+    "name": "Blep",
+    "symbol": "BLEP",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180554/small/u6jf6uicd85j3eml2kfz0sbbf0k2.png?1796540085"
+  },
+  {
+    "chainId": 1,
+    "address": "0xa392bb3be681535bd3bac31b12098745a8c921aa",
+    "name": "FOREVERS",
+    "symbol": "FRVRS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180557/small/forevers_frvrs.png?1796577279"
   }
 ]
