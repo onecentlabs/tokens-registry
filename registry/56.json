@@ -46026,5 +46026,21 @@
     "address": "0x7CCa7C8E9221462F634f957aa8512118953cd127",
     "decimals": 6,
     "logoURI": "https://tokens.pancakeswap.finance/images/0x7CCa7C8E9221462F634f957aa8512118953cd127.png"
+  },
+  {
+    "name": "Saturn",
+    "chainId": 56,
+    "symbol": "STRN",
+    "address": "0x9b0189B80C7041c98cE354531e039b8f0fa7258D",
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0x9b0189B80C7041c98cE354531e039b8f0fa7258D.png"
+  },
+  {
+    "name": "OpenAI",
+    "chainId": 56,
+    "symbol": "oOPENAI",
+    "address": "0xd25b3D6DEB9332BB5951C0318d9f357B1F0DEF71",
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0xd25b3D6DEB9332BB5951C0318d9f357B1F0DEF71.png"
   }
 ]

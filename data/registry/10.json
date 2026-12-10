@@ -11291,5 +11291,13 @@
     "symbol": "RLUSD",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/39651/small/RLUSD_200x200_%281%29.png?1727376633"
+  },
+  {
+    "chainId": 10,
+    "address": "0x1a149e21bd3e74b7018db79c988b4ba3bbc1873d",
+    "name": "WisdomTree 500 Digital Fund",
+    "symbol": "SPXUX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180565/small/spxux.png?1796651420"
   }
 ]

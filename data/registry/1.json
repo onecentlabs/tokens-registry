@@ -89757,5 +89757,53 @@
     "symbol": "FRVRS",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180557/small/forevers_frvrs.png?1796577279"
+  },
+  {
+    "chainId": 1,
+    "address": "0x873d589f38abbcdd1fca27261aba2f1aa0661d44",
+    "name": "WisdomTree 500 Digital Fund",
+    "symbol": "SPXUX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180565/small/spxux.png?1796651420"
+  },
+  {
+    "chainId": 1,
+    "address": "0x72934cd27c70f69c55371ee5c744b27a758882e2",
+    "name": "Saturn",
+    "symbol": "STRN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180591/small/Frame_2147225000.png?1796787091"
+  },
+  {
+    "chainId": 1,
+    "address": "0x6e90873db667b84dc2d5ad55127b3a327803fa13",
+    "name": "Soroxy",
+    "symbol": "SRX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180623/small/soroxy200X200.png?1796811080"
+  },
+  {
+    "chainId": 1,
+    "address": "0xf23d43e95f75355ac13dba0b2bb027a6e88b8c8a",
+    "name": "BJustCoin",
+    "symbol": "BJC",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180628/small/BJC-token-200x200.png?1796843122"
+  },
+  {
+    "chainId": 1,
+    "address": "0x150e27c944575a5a379e9c662cb116f00d766f5b",
+    "name": "USHP Limited U.S. Home Price Token",
+    "symbol": "USHP",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180635/small/ushp-token-circle-cream-200.png?1796863718"
+  },
+  {
+    "chainId": 1,
+    "address": "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+    "name": "Extended",
+    "symbol": "XTEN",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102179927/small/extended.png?1793359432"
   }
 ]

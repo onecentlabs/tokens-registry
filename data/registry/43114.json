@@ -8514,5 +8514,29 @@
     "symbol": "USAT",
     "decimals": 6,
     "logoURI": "https://assets.coingecko.com/coins/images/71792/small/usat_logo_200x200.png?1769440161"
+  },
+  {
+    "chainId": 43114,
+    "address": "0x37c7ffd1c7c78a92e3615e44ec6bb2cea3896959",
+    "name": "Avadaq",
+    "symbol": "ADAQ",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180345/small/adaq-logo-graphite-round.png?1796627263"
+  },
+  {
+    "chainId": 43114,
+    "address": "0x1a149e21bd3e74b7018db79c988b4ba3bbc1873d",
+    "name": "WisdomTree 500 Digital Fund",
+    "symbol": "SPXUX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180565/small/spxux.png?1796651420"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xee0064a1fecef1afa02371b711b2076409d17415",
+    "name": "REAL",
+    "symbol": "ASSET",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102172706/small/download.png?1774982021"
   }
 ]

@@ -32798,5 +32798,101 @@
     "symbol": "AANT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180351/small/aANT-logo.png?1795167069"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xcfce44f82e917e58ddf60a656e1c2cd278d81395",
+    "name": "Builders FirstSource (Stove Tokenized Stock)",
+    "symbol": "BLDRS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180598/small/BLDRs.png?1796808522"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x872aeaca78a6d90bbc9e4b700b5c514c193f5d1c",
+    "name": "Arrowhead Pharmaceuticals (Stove Tokenized Stock)",
+    "symbol": "ARWRS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180597/small/ARWRs.png?1796808519"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x9c43e47c6c0f14e57ba1129b4f0408a71641a4f9",
+    "name": "Simon Property (Stove Tokenized Stock)",
+    "symbol": "SPGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180593/small/SPGs.png?1796808503"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x134b4fe090c6b590572693a1e4ec37d6552dd113",
+    "name": "TPG Inc (Stove Tokenized Stock)",
+    "symbol": "TPGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180594/small/TPGs.png?1796808507"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x5a5772dd527f07fe73683771884c0cdd031c600d",
+    "name": "Ritchie Bros Auctioneers (Stove Tokenized Stock)",
+    "symbol": "RBAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180592/small/RBAs.png?1796808500"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x28793c6f177f419ebbf7e03089fbd849281ecb9b",
+    "name": "Symbotic (Stove Tokenized Stock)",
+    "symbol": "SYMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180595/small/SYMs.png?1796808512"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x1f6d65cab6ab468f1644bd257640512d40840697",
+    "name": "AECOM Technology (Stove Tokenized Stock)",
+    "symbol": "ACMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180599/small/ACMs.png?1796808525"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xa0d0e13b23fe8bfd818eacb6dfaf4a55c6cc0b77",
+    "name": "A.O. Smith (Stove Tokenized Stock)",
+    "symbol": "AOSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180596/small/AOSs.png?1796808515"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x663cb8f429cf8c14c86e0d23b4a4483c2a93b703",
+    "name": "Hilton Worldwide (Stove Tokenized Stock)",
+    "symbol": "HLTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180600/small/HLTs.png?1796808527"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x8598713c87351ba926825470ecf9dbe7a319c593",
+    "name": "Marathon Petroleum (Stove Tokenized Stock)",
+    "symbol": "MPCS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180601/small/MPCs.png?1796808531"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x10dedcbc9601aec2a941edbb4d13fca7fc820f38",
+    "name": "Extended",
+    "symbol": "XTEN",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102179927/small/extended.png?1793359432"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x4122047076a1106618e984a8776a3f7bbcb1d429",
+    "name": "WisdomTree 500 Digital Fund",
+    "symbol": "SPXUX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180565/small/spxux.png?1796651420"
   }
 ]
