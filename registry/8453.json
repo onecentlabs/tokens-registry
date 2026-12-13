@@ -34998,5 +34998,13 @@
     "symbol": "SPXUX",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180565/small/spxux.png?1796651420"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x89a0a44100628b1011ee69783ce867f26c32d07a",
+    "name": "Super Seeder",
+    "symbol": "SEED",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180664/small/seed-logo-200x200-coingecko.png?1797152586"
   }
 ]

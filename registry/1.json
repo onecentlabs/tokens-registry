@@ -89805,5 +89805,61 @@
     "symbol": "XTEN",
     "decimals": 6,
     "logoURI": "https://assets.coingecko.com/coins/images/102179927/small/extended.png?1793359432"
+  },
+  {
+    "chainId": 1,
+    "address": "0x69d85fead9e5ec97d392fa44d9400849bd68d666",
+    "name": "PEEK",
+    "symbol": "PEEK",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180655/small/peek_avatar.jpg?1797094607"
+  },
+  {
+    "chainId": 1,
+    "address": "0xd1845a294f6a2f702ca3d1778c76fc4254ee9f51",
+    "name": "Quanthereum",
+    "symbol": "QTH",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180640/small/photo_2026-12-09_11-53-30.jpg?1796959764"
+  },
+  {
+    "chainId": 1,
+    "address": "0x0059188d454c858d069de5053fd4ca0dddd4a836",
+    "name": "DYPE",
+    "symbol": "DYPE",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180659/small/DYPE.png?1797140909"
+  },
+  {
+    "chainId": 1,
+    "address": "0x8f4507d315acf966fe21f9f4fee4f7e1a6d4c400",
+    "name": "RealFi Staked sUSDrf",
+    "symbol": "SUSDRF",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180656/small/susdr-icon.png?1797095327"
+  },
+  {
+    "chainId": 1,
+    "address": "0xf12cbb0b9a0bcc6fc6782775f513bee049516ac9",
+    "name": "Unicoin",
+    "symbol": "UNCN",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180663/small/application-unicoin-200x200.webp?1797151895"
+  },
+  {
+    "chainId": 1,
+    "address": "0xd75647217206052f6090678905026aa374431563",
+    "name": "RealFi USDrf (Ethereum)",
+    "symbol": "USDRF",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180645/small/usdr-icon.png?1796965391"
+  },
+  {
+    "chainId": 1,
+    "address": "0x87622385f960fccb3121d6d0a9513bd1d9bed6ca",
+    "name": "Anchorpoint HKD At Par",
+    "symbol": "HKDAP",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102175531/small/Anchorpoint_Token_HK_FA_RGB.png?1790136821"
   }
 ]
