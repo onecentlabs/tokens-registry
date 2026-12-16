@@ -35006,5 +35006,21 @@
     "symbol": "SEED",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180664/small/seed-logo-200x200-coingecko.png?1797152586"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb0df6379ba1692841965a0745ac1bd3046d79ba3",
+    "name": "ATBASH",
+    "symbol": "ATBASH",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180670/small/atbash_token_200x200.png?1797218492"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+    "name": "GenLayer",
+    "symbol": "GEN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102175632/small/photo_2026-11-20_11-59-18.jpg?1795764937"
   }
 ]

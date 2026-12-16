@@ -32894,5 +32894,37 @@
     "symbol": "SPXUX",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180565/small/spxux.png?1796651420"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xb6fcf928c90c70c9a8395b9b5419dcb3b05d7f97",
+    "name": "Globus Medical (Stove Tokenized Stock)",
+    "symbol": "GMEDS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180680/small/GMEDs.png?1797337537"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x21898efabfcac4920b0e9b1f51c3e1e5983a279f",
+    "name": "Northrop Grumman (Stove Tokenized Stock)",
+    "symbol": "NOCS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180679/small/NOCs.png?1797337535"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x911ed626ca2cecb4b2059795cfa09a1b4f9b8ce7",
+    "name": "Cheniere Energy (Stove Tokenized Stock)",
+    "symbol": "LNGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180678/small/LNGs.png?1797337532"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xd5ea4bcd39eeb5066df5615fa02cfe4d22aa7212",
+    "name": "Zions Bancorp (Stove Tokenized Stock)",
+    "symbol": "ZIONS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180677/small/ZIONs.png?1797337523"
   }
 ]

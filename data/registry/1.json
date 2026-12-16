@@ -89861,5 +89861,21 @@
     "symbol": "HKDAP",
     "decimals": 6,
     "logoURI": "https://assets.coingecko.com/coins/images/102175531/small/Anchorpoint_Token_HK_FA_RGB.png?1790136821"
+  },
+  {
+    "chainId": 1,
+    "address": "0x732a8f6c63e10ee99ad2c0c229d6607d0ac7e693",
+    "name": "Wrapped Qbit",
+    "symbol": "WQBT",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180675/small/logo-icon-1024.png?1797277308"
+  },
+  {
+    "chainId": 1,
+    "address": "0xc06c83a835247b18ef8fda4c7d1a101ea72048c1",
+    "name": "Auxite Reserve",
+    "symbol": "AUXR",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102174810/small/AUXR_logo_200_current.png?1785001381"
   }
 ]
