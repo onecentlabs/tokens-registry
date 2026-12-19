@@ -32926,5 +32926,77 @@
     "symbol": "ZIONS",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180677/small/ZIONs.png?1797337523"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x3168aaa4e7eb57706bb500279c5917df7ddc14b9",
+    "name": "Hartford Insurance (Stove Tokenized Stock)",
+    "symbol": "HIGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180696/small/HIGs.png?1797425151"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xdafce27beca4f45ffce8b18a91e4384e31ed7920",
+    "name": "Modine Manufacturing (Stove Tokenized Stock)",
+    "symbol": "MODS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180697/small/MODs.png?1797425154"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x66cfb12600d1b700267f157f34f59c8980cde155",
+    "name": "Targa Resources (Stove Tokenized Stock)",
+    "symbol": "TRGPS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180700/small/TRGPs.png?1797425163"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x6cb8acc677f54ad6c654c67cce3d9363d9a3b070",
+    "name": "Sunbelt Rentals Holdings (Stove Tokenized Stock)",
+    "symbol": "SUNBS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180698/small/SUNBs.png?1797425158"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x0d3318e97192f507928d528c61e525e0775e53d3",
+    "name": "Clorox (Stove Tokenized Stock)",
+    "symbol": "CLXS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180699/small/CLXs.png?1797425160"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x79b6928644cb9bba2386d048ed4e053e4beb6162",
+    "name": "Aflac Inc (Stove Tokenized Stock)",
+    "symbol": "AFLS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180692/small/AFLs.png?1797425139"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x87fae68dcde8963a496a905b129175dc4a43a304",
+    "name": "Warner Music (Stove Tokenized Stock)",
+    "symbol": "WMGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180694/small/WMGs.png?1797425145"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xc69b681429b0b316a6fa4560cc51df147ef89ba0",
+    "name": "Somnigroup International (Stove Tokenized Stock)",
+    "symbol": "SGIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180695/small/SGIs.png?1797425148"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe5c41c78cc9e233e7f4bb0fcd7a63336f4a6aa29",
+    "name": "Gildan Activewear (Stove Tokenized Stock)",
+    "symbol": "GILS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180693/small/GILs.png?1797425142"
   }
 ]

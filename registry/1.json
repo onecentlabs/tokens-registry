@@ -89877,5 +89877,13 @@
     "symbol": "AUXR",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102174810/small/AUXR_logo_200_current.png?1785001381"
+  },
+  {
+    "chainId": 1,
+    "address": "0x709ab533d18e652ecd56423d71c0241a0ee56a3b",
+    "name": "Energy Substantiation WTI Crude Oil",
+    "symbol": "WTIC",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180720/small/token-logo-200.png?1797578233"
   }
 ]

@@ -35022,5 +35022,37 @@
     "symbol": "GEN",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102175632/small/photo_2026-11-20_11-59-18.jpg?1795764937"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5",
+    "name": "Gifted Stock",
+    "symbol": "BOX",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180703/small/icon_graphite.png?1797443884"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x59825a50760c1ae69fc19db45a8b4327556d66dc",
+    "name": "Kojin Crown",
+    "symbol": "CROWN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180714/small/kojin-crown-200.png?1797499806"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xd08ff437a674571d7661a0d8ae9e324a6725cccc",
+    "name": "CLANK INU",
+    "symbol": "CLANK",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180713/small/IMG_8130.jpeg?1797499762"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb7d903083bb5129062daee518731a9a08491c46c",
+    "name": "NUVA HOME",
+    "symbol": "NVHOME",
+    "decimals": 12,
+    "logoURI": "https://assets.coingecko.com/coins/images/102179338/small/Darkmode.png?1791516127"
   }
 ]

@@ -8538,5 +8538,37 @@
     "symbol": "ASSET",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102172706/small/download.png?1774982021"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xda962f7a0308e9d4f2f60c5aab94f173c26d1a1d",
+    "name": "Hastra Wrapped YLDS",
+    "symbol": "WYLDS",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/71001/small/wYLDS_Token.png?1765093251"
+  },
+  {
+    "chainId": 43114,
+    "address": "0x19ebb35279a16207ec4ba82799cc64715065f7f6",
+    "name": "Hastra PRIME",
+    "symbol": "PRIME",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/71002/small/Frame_427319702.png?1765093510"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xed58fd2cd2c5081c59da3b179512f3b2137c04c6",
+    "name": "Hastra AUTO",
+    "symbol": "AUTO",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102174221/small/AUTO_200x200_%281%29.png?1782569824"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xe661366764d23b3dc52385e63c712ba89af5bc10",
+    "name": "Hastra SMB",
+    "symbol": "SMB",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102176678/small/smbtoken.png?1788499336"
   }
 ]
