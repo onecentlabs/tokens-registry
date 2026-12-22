@@ -35054,5 +35054,45 @@
     "symbol": "NVHOME",
     "decimals": 12,
     "logoURI": "https://assets.coingecko.com/coins/images/102179338/small/Darkmode.png?1791516127"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000bdb78b7b145fb15d7f",
+    "name": "Quadra",
+    "symbol": "QUADRA",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180737/small/quadra.jpg?1797754792"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x2d4bcc58fd1b101ae71c4b15c02178e1fbe777df",
+    "name": "MILF",
+    "symbol": "MILF",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180729/small/Blonde_Milf.png?1797692751"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb2000000000000000000005a41bef59807119850",
+    "name": "Figure Technology Solutions, Inc. (Coinbase Tokenized Stock)",
+    "symbol": "FIGRC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180731/small/FIGRc-official.png?1797693221"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x5f29bf1588ad90060a5fa99950da88ca60b9f03b",
+    "name": "Surplus intelligence",
+    "symbol": "SURPLUS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102173622/small/logo_400x400.png?1797837279"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x178f3ef8ad68479741e41a8068b3910d6cf8d2f5",
+    "name": "WOOF AGENT",
+    "symbol": "WOOFAGENT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180738/small/woofagent-logo-200x200.png?1797760429"
   }
 ]

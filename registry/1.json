@@ -89885,5 +89885,21 @@
     "symbol": "WTIC",
     "decimals": 6,
     "logoURI": "https://assets.coingecko.com/coins/images/102180720/small/token-logo-200.png?1797578233"
+  },
+  {
+    "chainId": 1,
+    "address": "0x232128844e5af56fd4b3f8bf97e08ab477282ab5",
+    "name": "Stable Staked Flying Tulip USD",
+    "symbol": "SSFTUSD",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180726/small/ssftusd-200.png?1797691842"
+  },
+  {
+    "chainId": 1,
+    "address": "0xfb89b1d4d1fc22b9796654053aa33be01fcb5434",
+    "name": "OWN",
+    "symbol": "OWN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180743/small/own_logo.jpg?1797838641"
   }
 ]

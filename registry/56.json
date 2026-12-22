@@ -46042,5 +46042,21 @@
     "address": "0xd25b3D6DEB9332BB5951C0318d9f357B1F0DEF71",
     "decimals": 18,
     "logoURI": "https://tokens.pancakeswap.finance/images/0xd25b3D6DEB9332BB5951C0318d9f357B1F0DEF71.png"
+  },
+  {
+    "name": "Paimon Tradable Anthropic SPV Token",
+    "chainId": 56,
+    "symbol": "xANT",
+    "address": "0xB400d37A651423C97e3F77A0C8EcC5B35AE7d1F4",
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0xB400d37A651423C97e3F77A0C8EcC5B35AE7d1F4.png"
+  },
+  {
+    "name": "Paimon Tradable DeepSeek SPV Token",
+    "chainId": 56,
+    "symbol": "xDEEP",
+    "address": "0xB4c8d0CfEF2F3892977C63951bBff4339E16E1D8",
+    "decimals": 18,
+    "logoURI": "https://tokens.pancakeswap.finance/images/0xB4c8d0CfEF2F3892977C63951bBff4339E16E1D8.png"
   }
 ]
