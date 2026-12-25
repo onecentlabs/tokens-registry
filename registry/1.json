@@ -89901,5 +89901,53 @@
     "symbol": "OWN",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180743/small/own_logo.jpg?1797838641"
+  },
+  {
+    "chainId": 1,
+    "address": "0xefdf8c073dbe1905942cab36ccbff285f4f14769",
+    "name": "ZeroFi",
+    "symbol": "ZFI",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180789/small/zfi-logo-200.png?1798066689"
+  },
+  {
+    "chainId": 1,
+    "address": "0x11c1b94294a7967092f747434dee4876eca5fd53",
+    "name": "kharYsma Coins",
+    "symbol": "KHACN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180791/small/KHACN_LOGO_200PXLS.png?1798098556"
+  },
+  {
+    "chainId": 1,
+    "address": "0x8dbb837418719a478674c3398d6716971b604dd5",
+    "name": "CTC",
+    "symbol": "CTC",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/10569/small/CTC.png?1798002739"
+  },
+  {
+    "chainId": 1,
+    "address": "0x25bac88afe5572f5a7f1670c22fd404ba47a30ad",
+    "name": "Midas Hyperithm Alpha",
+    "symbol": "MALPHA",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180792/small/malpha-Cpv9Q1jR.png?1798099141"
+  },
+  {
+    "chainId": 1,
+    "address": "0x59863989d080b22476db95656d0c3cc18be92214",
+    "name": "Argentine Peso token",
+    "symbol": "ARGT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180778/small/ARGt_logo_200x200.png?1798028469"
+  },
+  {
+    "chainId": 1,
+    "address": "0xfee29845569570f8e0119291dff77b7b93283aab",
+    "name": "Brazilian Real token",
+    "symbol": "BRAT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
   }
 ]

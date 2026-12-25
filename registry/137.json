@@ -14617,5 +14617,29 @@
     "symbol": "SPUSD",
     "decimals": 6,
     "logoURI": "https://assets.coingecko.com/coins/images/102180474/small/spusd-token-200.png?1795889521"
+  },
+  {
+    "chainId": 137,
+    "address": "0x50464be58912745447e24eb3bbdedcee10d3e056",
+    "name": "Argentine Peso token",
+    "symbol": "ARGT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180778/small/ARGt_logo_200x200.png?1798028469"
+  },
+  {
+    "chainId": 137,
+    "address": "0x59863989d080b22476db95656d0c3cc18be92214",
+    "name": "Brazilian Real token",
+    "symbol": "BRAT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
+  },
+  {
+    "chainId": 137,
+    "address": "0xa5a7b3933b89d386f1cc2efb9c932cc1dd08ed45",
+    "name": "KRW1",
+    "symbol": "KRW1",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/71665/small/_KRW1_Logo_v1.1-01.png?1768820330"
   }
 ]

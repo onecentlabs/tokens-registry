@@ -32998,5 +32998,189 @@
     "symbol": "GILS",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180693/small/GILs.png?1797425142"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xfc1d2efb0c28e8a401bd4831eb4895220f64cba7",
+    "name": "The Carlyle Group (Stove Tokenized Stock)",
+    "symbol": "CGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180798/small/CGs.png?1798101725"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xbab74292c110af7f392b79371061d8e4f45a56db",
+    "name": "Phillips 66 (Stove Tokenized Stock)",
+    "symbol": "PSXS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180802/small/PSXs.png?1798102349"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x12771b9598931937788efd3c2e347a503e74517a",
+    "name": "NetApp (Stove Tokenized Stock)",
+    "symbol": "NTAPS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180795/small/NTAPs.png?1798100122"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe92975c48005183ae715e1fb2e8ae89ebace47cb",
+    "name": "CF Industries Holdings (Stove Tokenized Stock)",
+    "symbol": "CFS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180796/small/CFs.png?1798101580"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x70415e94d42afcbf4b6a72dd1c7b92deb6206ccf",
+    "name": "Yum China (Stove Tokenized Stock)",
+    "symbol": "YUMCS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180753/small/YUMCs.png?1797939752"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xc3fa0a3ceb641e597e7e72477aef104eb0ff1a12",
+    "name": "WR Berkley (Stove Tokenized Stock)",
+    "symbol": "WRBS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180797/small/WRBs.png?1798101651"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x41392bada44ec6397d212539cf6959701d1959b5",
+    "name": "3M (Stove Tokenized Stock)",
+    "symbol": "MMMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180750/small/MMMs.png?1797939744"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x980d50d3ba519029ad4fb3d93aaa227cac96f837",
+    "name": "Air Products & Chemicals (Stove Tokenized Stock)",
+    "symbol": "APDS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180751/small/APDs.png?1797939747"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x447f21760cfb990fb1f9f5f2670d5080f2b03e32",
+    "name": "GoDaddy (Stove Tokenized Stock)",
+    "symbol": "GDDYS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180799/small/GDDYs.png?1798101838"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xcb7dffe0d00259f93f06afa6d1cf5d181515e85c",
+    "name": "Thomson Reuters (Stove Tokenized Stock)",
+    "symbol": "TRIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180793/small/TRIs.png?1798099268"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xd81f9359e9bd3f87ad4323d1b1bfa862c9bd5c81",
+    "name": "BJ's Wholesale Club Holdings (Stove Tokenized Stock)",
+    "symbol": "BJS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180794/small/BJs.png?1798099372"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xad3dae15a359727e840f1b90eece55844caf6d3d",
+    "name": "CubeSmart (Stove Tokenized Stock)",
+    "symbol": "CUBES",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180800/small/CUBEs.png?1798102175"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x50ce6063a69fe392098092912551c531c7d53059",
+    "name": "Brookfield Asset Management (Stove Tokenized Stock)",
+    "symbol": "BAMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180754/small/BAMs.png?1797939754"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xeef797622e6298ef0627f7ef9bd78d6899436b1a",
+    "name": "W.P. Carey Inc (Stove Tokenized Stock)",
+    "symbol": "WPCS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180755/small/WPCs.png?1797939757"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x7d3b313ec449e8a4eff06d7ef3104ecad9846de2",
+    "name": "Ball Corp (Stove Tokenized Stock)",
+    "symbol": "BALLS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180756/small/BALLs.png?1797939760"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x1587f9f75614a2e5cb6c2ef026915bac70a03d7d",
+    "name": "Wynn Resorts (Stove Tokenized Stock)",
+    "symbol": "WYNNS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180757/small/WYNNs.png?1797939762"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x8e9752a9f4189713d973d567899f3021dd1dbeb5",
+    "name": "CMS Energy (Stove Tokenized Stock)",
+    "symbol": "CMSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180758/small/CMSs.png?1797939765"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x9b5569250de518fe4d2234b91d60491110a9b01d",
+    "name": "Vertex Pharmaceuticals (Stove Tokenized Stock)",
+    "symbol": "VRTXS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180752/small/VRTXs.png?1797939749"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xc4ed6aba5373d78e160f4df39e011f078be54df8",
+    "name": "Brazilian Real token",
+    "symbol": "BRAT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x6a404499d965088c91188ed11050b568933835a9",
+    "name": "Rogers Communications (Stove Tokenized Stock)",
+    "symbol": "RCIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180749/small/RCIs.png?1797939742"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x71e8426718e9383ea7b3704750d114c9eb4ff499",
+    "name": "Solstice Advanced Materials (Stove Tokenized Stock)",
+    "symbol": "SOLSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180801/small/SOLSs.png?1798102255"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x59863989d080b22476db95656d0c3cc18be92214",
+    "name": "Argentine Peso token",
+    "symbol": "ARGT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180778/small/ARGt_logo_200x200.png?1798028469"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe38c72bff3c408e77d1878edc4699a61a6b365e4",
+    "name": "NUVA nvYLDS",
+    "symbol": "NVYLDS",
+    "decimals": 12,
+    "logoURI": "https://assets.coingecko.com/coins/images/102171891/small/nvYLDS.png?1778600155"
   }
 ]

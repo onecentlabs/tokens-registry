@@ -7847,5 +7847,13 @@
     "symbol": "CC",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/70468/small/Canton-Ticker_%281%29.png?1762826299"
+  },
+  {
+    "chainId": 999,
+    "address": "0x5bbf7f38d743def47ce113b82103c5783c4a6141",
+    "name": "DIAM",
+    "symbol": "DIAM",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/54369/small/diam.jpg?1739416154"
   }
 ]

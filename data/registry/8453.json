@@ -35094,5 +35094,125 @@
     "symbol": "WOOFAGENT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180738/small/woofagent-logo-200x200.png?1797760429"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb4e63e6bb561754c8e8b4fc0704775fe4ed8fb42",
+    "name": "OpenHilbert",
+    "symbol": "OHLB",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180780/small/A-QjvN9V.png?1798028837"
+  },
+  {
+    "chainId": 8453,
+    "address": "0x398bcb3b6140374f8abdf4b2e6599f2e5ae96174",
+    "name": "CLI",
+    "symbol": "CLI",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180769/small/cli-logo-200.png?1798011979"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
+    "name": "OpenRattle",
+    "symbol": "RATTLE",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180766/small/1es3ru6cprn4dgsafchlwxx8u9ix.?1797942958"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb2000000000000000000004f13a2441d3c82ee54",
+    "name": "Voyager Technologies, Inc. (Coinbase Tokenized Stock)",
+    "symbol": "VOYGC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180776/small/VOYGc-official.png?1798027307"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000559ec0bedaacf436ea",
+    "name": "Sharplink, Inc. (Coinbase Tokenized Stock)",
+    "symbol": "SBETC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180775/small/SBETc-official.png?1798027304"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb2000000000000000000003963c3beaa3eba9bfc",
+    "name": "Quantinuum Inc. (Coinbase Tokenized Stock)",
+    "symbol": "QNTC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180774/small/QNTc-official.png?1798027302"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb20000000000000000000054e32549296d805cb2",
+    "name": "iShares Nasdaq 100 ETF (Coinbase Tokenized Stock)",
+    "symbol": "IQQC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180773/small/IQQc-official.png?1798027299"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000363b5ec76c4eddd308",
+    "name": "iShares Gold Trust (Coinbase Tokenized Stock)",
+    "symbol": "IAUC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180772/small/IAUc-official.png?1798027294"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000568e6b6a8096aa847c",
+    "name": "iShares Future AI & Tech ETF (Coinbase Tokenized Stock)",
+    "symbol": "ARTYC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180771/small/ARTYc-official.png?1798027291"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb2000000000000000000001462e04dd600c172fe",
+    "name": "iShares Core MSCI EAFE ETF (Coinbase Tokenized Stock)",
+    "symbol": "IEFAC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180770/small/TLTc-official.png?1798027286"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb20000000000000000000062f9450166b8366f3c",
+    "name": "iShares 20+ Year Treasury Bond ETF",
+    "symbol": "TLTC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180760/small/TLTc-official.png?1797940941"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb20000000000000000000048be148e888f416cb7",
+    "name": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock)",
+    "symbol": "IBITC",
+    "decimals": 8,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180761/small/IBITc-official.png?1797940949"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd",
+    "name": "Argentine Peso token",
+    "symbol": "ARGT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180778/small/ARGt_logo_200x200.png?1798028469"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xfee29845569570f8e0119291dff77b7b93283aab",
+    "name": "Brazilian Real token",
+    "symbol": "BRAT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xa4fd4e032c43de2c0efddce2ec4e27b6fabbbbab",
+    "name": "kharYsma Coins",
+    "symbol": "KHACN",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180791/small/KHACN_LOGO_200PXLS.png?1798098556"
   }
 ]

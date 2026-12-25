@@ -8570,5 +8570,21 @@
     "symbol": "SMB",
     "decimals": 6,
     "logoURI": "https://assets.coingecko.com/coins/images/102176678/small/smbtoken.png?1788499336"
+  },
+  {
+    "chainId": 43114,
+    "address": "0x2e4e93eca2e16e4989b894e188b7f7fc0175703b",
+    "name": "Argentine Peso token",
+    "symbol": "ARGT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180778/small/ARGt_logo_200x200.png?1798028469"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xc4ed6aba5373d78e160f4df39e011f078be54df8",
+    "name": "Brazilian Real token",
+    "symbol": "BRAT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
   }
 ]
