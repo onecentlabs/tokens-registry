@@ -89949,5 +89949,53 @@
     "symbol": "BRAT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
+  },
+  {
+    "chainId": 1,
+    "address": "0x4f3004160e6e21239f3e356e817eb215e3366795",
+    "name": "ZeroFi Bridged XMR",
+    "symbol": "ZXMR",
+    "decimals": 12,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180807/small/zxmr-logo-200.png?1798169131"
+  },
+  {
+    "chainId": 1,
+    "address": "0x619fb742cb2b77361793daaebac8017642178a56",
+    "name": "Twin Finance Bolivian Boliviano",
+    "symbol": "BOLT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180813/small/BOLt_200x200.png?1798189281"
+  },
+  {
+    "chainId": 1,
+    "address": "0x350fc4f9aa8fd42db5e8a7242e80beaed76db7bb",
+    "name": "Twin Finance Chilean Peso",
+    "symbol": "CHLT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180814/small/CHLt_200x200.png?1798189304"
+  },
+  {
+    "chainId": 1,
+    "address": "0x25df36d0ec7d26ec791316167a5e949e65c9f8e5",
+    "name": "Twin Finance Mexican Peso",
+    "symbol": "MEXT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180815/small/MEXt_200x200.png?1798189326"
+  },
+  {
+    "chainId": 1,
+    "address": "0x6d937ff125caeb81b33ee166be50f482d61e1466",
+    "name": "Twin Finance Peruvian Sol",
+    "symbol": "PERT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180816/small/PERt_200x200.png?1798189380"
+  },
+  {
+    "chainId": 1,
+    "address": "0xf016413834e6d1a14f3d628b11d6ef725a6bdbdd",
+    "name": "Twin Finance Colombian Peso",
+    "symbol": "COLT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180817/small/COLt_200x200.png?1798189430"
   }
 ]

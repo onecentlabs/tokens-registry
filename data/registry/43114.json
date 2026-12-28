@@ -8586,5 +8586,45 @@
     "symbol": "BRAT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180779/small/BRAt_logo_200x200.png?1798028558"
+  },
+  {
+    "chainId": 43114,
+    "address": "0x1edf5e61b6a4fe19fef3a695328f61aaa07728ea",
+    "name": "Twin Finance Bolivian Boliviano",
+    "symbol": "BOLT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180813/small/BOLt_200x200.png?1798189281"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xb96aa6babccd738d6644add4912fe5efbebf5a25",
+    "name": "Twin Finance Chilean Peso",
+    "symbol": "CHLT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180814/small/CHLt_200x200.png?1798189304"
+  },
+  {
+    "chainId": 43114,
+    "address": "0x899438713f62b04d6cd8e8709986f7256fb6e3d9",
+    "name": "Twin Finance Mexican Peso",
+    "symbol": "MEXT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180815/small/MEXt_200x200.png?1798189326"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xa16d5db80a45157e0e451750b81ff0cc0b61d558",
+    "name": "Twin Finance Peruvian Sol",
+    "symbol": "PERT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180816/small/PERt_200x200.png?1798189380"
+  },
+  {
+    "chainId": 43114,
+    "address": "0xe8dbc4680235ccaeff48e4c0b0eaceebb89e5e17",
+    "name": "Twin Finance Colombian Peso",
+    "symbol": "COLT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180817/small/COLt_200x200.png?1798189430"
   }
 ]
