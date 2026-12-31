@@ -33222,5 +33222,301 @@
     "symbol": "MEXT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180815/small/MEXt_200x200.png?1798189326"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x30fecb50e2c2be53312c929fef5109c3a6449bcd",
+    "name": "Hut 8 (Stove Tokenized Stock)",
+    "symbol": "HUTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180865/small/HUTs.png?1798621235"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x1e5585633de34150341cf1ffc61785ebc118dcef",
+    "name": "Cenovus Energy (Stove Tokenized Stock)",
+    "symbol": "CVES",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180848/small/CVEs.png?1798538159"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x12af7d0e9be7e0a5422538ec94c943f4f33cfe39",
+    "name": "Valley National Bancorp (Stove Tokenized Stock)",
+    "symbol": "VLYS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180850/small/VLYs.png?1798538172"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x2a52f81928808bf867c4cae70a7c3235c413ad35",
+    "name": "Honeywell Aerospace (Stove Tokenized Stock)",
+    "symbol": "HONAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180864/small/HONAs.png?1798621231"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x22b97f21fc1eb8d91a8b7447d0fec0533a698ea6",
+    "name": "Entegris (Stove Tokenized Stock)",
+    "symbol": "ENTGS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180872/small/ENTGs.png?1798621256"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x980ffb49181d6087fe2ac364b81bc19e481df7ce",
+    "name": "Vertiv Holdings (Stove Tokenized Stock)",
+    "symbol": "VRTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180871/small/VRTs.png?1798621254"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xfde94b91726ead85e52bfbef5a230d4ec5954c38",
+    "name": "Baxter International Inc (Stove Tokenized Stock)",
+    "symbol": "BAXS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180851/small/BAXs.png?1798538178"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x76df864ffbe240ae22344ef01cbe2c9cfc2b71e6",
+    "name": "NiSource (Stove Tokenized Stock)",
+    "symbol": "NIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180866/small/NIs.png?1798621236"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xb75ec5d9db1f122ba38c2a4966b5758b2b7de136",
+    "name": "NXP Semiconductors (Stove Tokenized Stock)",
+    "symbol": "NXPIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180867/small/NXPIs.png?1798621240"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe61bfb8b94606ad1bd637c9317cb292e0d8a69ce",
+    "name": "Monster Beverage (Stove Tokenized Stock)",
+    "symbol": "MNSTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180868/small/MNSTs.png?1798621242"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xf541d5ce594aaf151ec488c2f866c6982a89f58d",
+    "name": "CVS Health (Stove Tokenized Stock)",
+    "symbol": "CVSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180863/small/CVSs.png?1798621229"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xf1318941630d1ded39ba65ac881cceed97cca59c",
+    "name": "Janus Living (Stove Tokenized Stock)",
+    "symbol": "JANS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180878/small/JANs.png?1798621287"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x8cd74beeb2fc6a23b3e0342c2849bf05570c3daa",
+    "name": "Elanco Animal Health (Stove Tokenized Stock)",
+    "symbol": "ELANS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180869/small/ELANs.png?1798621246"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x79a14b568c13b50a4daad30f4ef333264bbb802f",
+    "name": "Klarna Group (Stove Tokenized Stock)",
+    "symbol": "KLARS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180870/small/KLARs.png?1798621251"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x92a3f7ef67954d672a388cd032edfbcb83335988",
+    "name": "Keysight Technologies (Stove Tokenized Stock)",
+    "symbol": "KEYSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180873/small/KEYSs.png?1798621261"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe61a6f33fbc35be94e03d4695805b1e39d58fb6b",
+    "name": "Amrize (Stove Tokenized Stock)",
+    "symbol": "AMRZS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180874/small/AMRZs.png?1798621265"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xd5d8776a24fe0619915b74e4d1e5c43df0e77c18",
+    "name": "Viatris (Stove Tokenized Stock)",
+    "symbol": "VTRSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180853/small/VTRSs.png?1798538194"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xbe1f91635574f3425c5a0533814399e3c6930bde",
+    "name": "Verisk Analytics (Stove Tokenized Stock)",
+    "symbol": "VRSKS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180875/small/VRSKs.png?1798621272"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xa409445689a2b34853064595f279815eea85be0d",
+    "name": "Teradyne (Stove Tokenized Stock)",
+    "symbol": "TERS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180835/small/TERs.png?1798538107"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x8c1bf7687336cf872331acb3b5e958ead5fadf2d",
+    "name": "Ross Stores (Stove Tokenized Stock)",
+    "symbol": "ROSTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180876/small/ROSTs.png?1798621279"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe6bd4d08986aef7f17883bbf73a9ddc2a68f4164",
+    "name": "Onto Innovation (Stove Tokenized Stock)",
+    "symbol": "ONTOS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180877/small/ONTOs.png?1798621282"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xccf92cb7c999fb4e20f234fd5dcf258e5fb1050f",
+    "name": "Aramark (Stove Tokenized Stock)",
+    "symbol": "ARMKS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180879/small/ARMKs.png?1798621289"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xd9ff50f3406a1a70ffbb1e1ad8bf8dc80236f504",
+    "name": "Tempus AI (Stove Tokenized Stock)",
+    "symbol": "TEMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180836/small/TEMs.png?1798538109"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x2a80acbff50e91c44beb3157fddfbca496eea91f",
+    "name": "The Kroger Co. (Stove Tokenized Stock)",
+    "symbol": "KRS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180838/small/KRs.png?1798538115"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x9d4425c6cadc617cc78d931de66b8828ac558067",
+    "name": "Johnson Controls (Stove Tokenized Stock)",
+    "symbol": "JCIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180837/small/JCIs.png?1798538111"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xa3ee616ae7d30107ffd7a5e7c1831ecc5c637565",
+    "name": "General Motors (Stove Tokenized Stock)",
+    "symbol": "GMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180839/small/GMs.png?1798538116"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x1cd1dfb33811a61b04c307c35b0d9c0317978d03",
+    "name": "Fox Corp-A (Stove Tokenized Stock)",
+    "symbol": "FOXAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180854/small/FOXAs.png?1798538197"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x505ab539ead3d568f15e58bf9c583e99bad79d0f",
+    "name": "Permian Resources (Stove Tokenized Stock)",
+    "symbol": "PRS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180849/small/PRs.png?1798538167"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x98bc8d6100c71594140f5aa7ed1a626700e6735e",
+    "name": "Boeing (Stove Tokenized Stock)",
+    "symbol": "BAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180840/small/BAs.png?1798538121"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x17cd404496e7f5c6fd4f3f9d5e9b6bb412e59c7a",
+    "name": "Delta Air Lines (Stove Tokenized Stock)",
+    "symbol": "DALS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180841/small/DALs.png?1798538123"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x8eed4f7686064424d9c47834e82318f1ebcbd230",
+    "name": "U.S. Bancorp (Stove Tokenized Stock)",
+    "symbol": "USBS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180842/small/USBs.png?1798538126"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xb52d7327ffbd219fd0970e6e3f90c221776b6170",
+    "name": "Analog Devices (Stove Tokenized Stock)",
+    "symbol": "ADIS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180843/small/ADIs.png?1798538128"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe3070c13aa2cc0fcdfa86cb46a5b9868bd256ae3",
+    "name": "Carrier Global (Stove Tokenized Stock)",
+    "symbol": "CARRS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180844/small/CARRs.png?1798538131"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xa0d0f6b709b6d883b786590c9f21caab03566da4",
+    "name": "Samsara (Stove Tokenized Stock)",
+    "symbol": "IOTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180845/small/IOTs.png?1798538140"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x648ff4f399574d4c88bd98ffd5edb848f28a955e",
+    "name": "Skyworks Solutions (Stove Tokenized Stock)",
+    "symbol": "SWKSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180846/small/SWKSs.png?1798538145"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x81e0ffa600f85f5b285467a53a38ef5b06504723",
+    "name": "News Corp-A (Stove Tokenized Stock)",
+    "symbol": "NWSAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180847/small/NWSAs.png?1798538152"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x78d6d565db1af2add1df3afad9a79c4b3a627585",
+    "name": "Williams (Stove Tokenized Stock)",
+    "symbol": "WMBS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180852/small/WMBs.png?1798538190"
   }
 ]

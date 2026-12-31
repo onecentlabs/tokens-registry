@@ -35254,5 +35254,21 @@
     "symbol": "COLT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180817/small/COLt_200x200.png?1798189430"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb462a5039a540883508ee37b5cf3999647557ba3",
+    "name": "Field Atlas",
+    "symbol": "ATLAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180829/small/atlas-logo-200.png?1798444475"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000c6bfaaf26aad50f901",
+    "name": "Sovereign Agent",
+    "symbol": "SVAG",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180887/small/logo-200.png?1798623802"
   }
 ]

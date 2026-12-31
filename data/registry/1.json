@@ -89997,5 +89997,37 @@
     "symbol": "COLT",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180817/small/COLt_200x200.png?1798189430"
+  },
+  {
+    "chainId": 1,
+    "address": "0x7dc7aa238e7c7dbb160f5665e33c909accca1b0d",
+    "name": "Clink",
+    "symbol": "CLINK",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180828/small/x-avatar_5x.png?1798443711"
+  },
+  {
+    "chainId": 1,
+    "address": "0xd4e3500afe363dbe6f08b82d461b37217cc6ef7e",
+    "name": "PJAF Cayman Tokenized Class B",
+    "symbol": "JOYAX",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180880/small/payjoy-token-logo.png?1798622111"
+  },
+  {
+    "chainId": 1,
+    "address": "0xb6dc5e5f5b6f8cc25243c7966708785b7273d72f",
+    "name": "PJAF Tokenized Class B",
+    "symbol": "JOYA",
+    "decimals": 6,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180881/small/payjoy-token-logo.png?1798622115"
+  },
+  {
+    "chainId": 1,
+    "address": "0x0d9e0916ea60d5439f1535bea4cb83b25780eb36",
+    "name": "DAC",
+    "symbol": "DACT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180808/small/N3hMCsla.jpg?1798187169"
   }
 ]
