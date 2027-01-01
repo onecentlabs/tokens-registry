@@ -33518,5 +33518,85 @@
     "symbol": "WMBS",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180852/small/WMBs.png?1798538190"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xe8ecbcba9dd302f622fd22bf8150a1ac072f1155",
+    "name": "Fifth Third Bancorp (Stove Tokenized Stock)",
+    "symbol": "FITBS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180894/small/FITBs.png?1798703710"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x55f7a3689b48aeb5260d23df5778ba899f645d1e",
+    "name": "Weyerhaeuser Co (Stove Tokenized Stock)",
+    "symbol": "WYS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180892/small/WYs.png?1798703436"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xfd58f50fd9316abe8f1ee29c219f3987585527e2",
+    "name": "Agnico Eagle (Stove Tokenized Stock)",
+    "symbol": "AEMS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180897/small/AEMs.png?1798704621"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xa45bef5e2aa228d678bcdaea4239eb0b0a221018",
+    "name": "RTX Corp (Stove Tokenized Stock)",
+    "symbol": "RTXS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180898/small/RTXs.png?1798705024"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xec12c2564f3da36367467d0cf4abab0668ca47ca",
+    "name": "Dynatrace (Stove Tokenized Stock)",
+    "symbol": "DTS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180899/small/DTs.png?1798705102"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xcab498781f053ab2b0fbe54535e3c0c9534fdf18",
+    "name": "Gen Digital (Stove Tokenized Stock)",
+    "symbol": "GENS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180900/small/GENs.png?1798705161"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x9081a9e8edc61e9f7bb4e1f82c5b07271adb9ef2",
+    "name": "Suncor Energy (Stove Tokenized Stock)",
+    "symbol": "SUS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180901/small/SUs.png?1798705233"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x74e279061c0d5feb3984e05aa21af18648f3551e",
+    "name": "Apache (Stove Tokenized Stock)",
+    "symbol": "APAS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180895/small/APAs.png?1798703778"
+  },
+  {
+    "chainId": 42161,
+    "address": "0x265272c0b147a535fc15277cb54670291ae22d98",
+    "name": "Southern (Stove Tokenized Stock)",
+    "symbol": "SOS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180896/small/SOs.png?1798704488"
+  },
+  {
+    "chainId": 42161,
+    "address": "0xb6e665d123b92cb1e34d9dc6a4e42f8f39967d57",
+    "name": "JBS N.V (Stove Tokenized Stock)",
+    "symbol": "JBSS",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180893/small/JBSs.png?1798703509"
   }
 ]

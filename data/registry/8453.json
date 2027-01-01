@@ -35270,5 +35270,21 @@
     "symbol": "SVAG",
     "decimals": 18,
     "logoURI": "https://assets.coingecko.com/coins/images/102180887/small/logo-200.png?1798623802"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xbc1dc156865167912cf9ea322e7e093928456ae5",
+    "name": "Yung Brian",
+    "symbol": "YB",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180891/small/yb4.png?1798703287"
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000b7fff6908221a6111b",
+    "name": "Quadra Bot",
+    "symbol": "QBOT",
+    "decimals": 18,
+    "logoURI": "https://assets.coingecko.com/coins/images/102180890/small/QBOT_logo_for_CoinGecko.png?1798703017"
   }
 ]
